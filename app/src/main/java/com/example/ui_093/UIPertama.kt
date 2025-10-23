@@ -77,7 +77,6 @@ fun AktivitasPertama(modifier: Modifier = Modifier) {
             }
         }
 
-        // Footer Copyright
         Box(
             modifier = Modifier
                 .fillMaxWidth()
