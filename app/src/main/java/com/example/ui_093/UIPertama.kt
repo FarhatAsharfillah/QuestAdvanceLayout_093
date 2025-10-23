@@ -47,15 +47,13 @@ fun AktivitasPertama(modifier: Modifier = Modifier) {
             ) {
                 val gambar = painterResource(id = R.drawable.Logo_Umy)
                 Image(
-                    painter = gambar,
-                    contentDescription = null,
-                    modifier = Modifier
+                        painter = gambar,
+                        contentDescription = null,
+                        modifier = Modifier
                         .size(100.dp)
                         .padding(5.dp)
                 )
-
                 Spacer(modifier = Modifier.width(30.dp))
-
                 Column {
                     Text(
                         text = stringResource(R.string.nama),
