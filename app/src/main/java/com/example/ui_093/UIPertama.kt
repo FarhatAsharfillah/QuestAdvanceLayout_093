@@ -58,6 +58,7 @@ fun AktivitasPertama(modifier: Modifier = Modifier) {
                 )
 
                 Spacer(modifier = Modifier.width(30.dp))
+
                 Column {
                     Text(
                         text = stringResource(R.string.nama),
@@ -72,5 +73,22 @@ fun AktivitasPertama(modifier: Modifier = Modifier) {
                         color = Color.Yellow,
                         modifier = Modifier.padding(top = 10.dp)
                     )
+                }
+            }
+        }
 
-
+        // Footer Copyright
+        Box(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(top = 50.dp)
+        ) {
+            Text(
+                text = stringResource(id = R.string.copy),
+                modifier = Modifier
+                    .align(Alignment.BottomCenter)
+                    .padding(10.dp)
+            )
+        }
+    }
+}
