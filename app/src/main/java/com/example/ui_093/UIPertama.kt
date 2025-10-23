@@ -35,12 +35,12 @@ fun AktivitasPertama(modifier: Modifier = Modifier) {
 
         Spacer(modifier = Modifier.height(20.dp))
 
-        // Kartu Informasi
+
         Card(
             modifier = Modifier
                 .fillMaxWidth()
                 .padding(12.dp),
-            colors = CardDefaults.cardColors(
+                colors = CardDefaults.cardColors(
                 containerColor = Color.DarkGray
             )
         ) {
