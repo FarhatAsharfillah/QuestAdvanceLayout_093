@@ -22,7 +22,7 @@ fun AktivitasPertama(modifier: Modifier = Modifier) {
             .fillMaxSize(),
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
-        // Judul Prodi dan Universitas
+
         Text(
             text = stringResource(R.string.prodi),
             fontSize = 35.sp,
@@ -32,10 +32,7 @@ fun AktivitasPertama(modifier: Modifier = Modifier) {
             text = stringResource(R.string.univ),
             fontSize = 22.sp
         )
-
         Spacer(modifier = Modifier.height(20.dp))
-
-
         Card(
             modifier = Modifier
                 .fillMaxWidth()
