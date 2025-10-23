@@ -71,15 +71,14 @@ fun AktivitasPertama(modifier: Modifier = Modifier) {
                 }
             }
         }
-
         Box(
-            modifier = Modifier
+                modifier = Modifier
                 .fillMaxWidth()
                 .padding(top = 50.dp)
         ) {
             Text(
-                text = stringResource(id = R.string.copy),
-                modifier = Modifier
+                    text = stringResource(id = R.string.copy),
+                    modifier = Modifier
                     .align(Alignment.BottomCenter)
                     .padding(10.dp)
             )
