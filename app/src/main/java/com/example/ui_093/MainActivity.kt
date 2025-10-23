@@ -20,8 +20,7 @@ class MainActivity : ComponentActivity() {
         setContent {
             UI_093Theme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-                    Greeting(
-                        name = "Android",
+                    AktivitasPertama(
                         modifier = Modifier.padding(innerPadding)
                     )
                 }
