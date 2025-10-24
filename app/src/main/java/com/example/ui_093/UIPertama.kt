@@ -98,4 +98,25 @@ fun AktivitasPertama(modifier: Modifier = Modifier) {
                         .size(100.dp)
                         .padding(5.dp)
                 )
-
+                Spacer(modifier = Modifier.width(30.dp))
+                Column {
+                    Text(
+                        text = stringResource(R.string.nama2),
+                        fontSize = 30.sp,
+                        fontFamily = FontFamily.Cursive,
+                        color = Color.White,
+                        modifier = Modifier.padding(top = 15.dp)
+                    )
+                    Text(
+                        text = stringResource(R.string.nomorhp),
+                        fontSize = 20.sp,
+                        color = Color.White
+                    )
+                    Text(
+                        text = stringResource(R.string.alamat2),
+                        fontSize = 20.sp,
+                        color = Color.White
+                    )
+                }
+            }
+        }
