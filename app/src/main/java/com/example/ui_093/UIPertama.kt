@@ -11,6 +11,7 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 
@@ -18,38 +19,48 @@ import androidx.compose.ui.unit.sp
 fun AktivitasPertama(modifier: Modifier = Modifier) {
     Column(
         modifier = modifier
-            .padding(top = 100.dp)
-            .fillMaxSize(),
-        horizontalAlignment = Alignment.CenterHorizontally
+            .fillMaxSize()
+            .padding(top = 80.dp),
+        horizontalAlignment = Alignment.CenterHorizontally,
+        verticalArrangement = Arrangement.Top
     ) {
 
-        Text(
-            text = stringResource(R.string.prodi),
-            fontSize = 35.sp,
-            fontWeight = FontWeight.Bold
-        )
-        Text(
-            text = stringResource(R.string.univ),
-            fontSize = 22.sp
-        )
+        // ====== HEADER (Teks Tengah) ======
+        Column(
+            horizontalAlignment = Alignment.CenterHorizontally,
+            modifier = Modifier.fillMaxWidth()
+        ) {
+            Text(
+                text = stringResource(R.string.prodi),
+                fontSize = 35.sp,
+                fontWeight = FontWeight.Bold,
+                color = Color.Black
+            )
+            Text(
+                text = stringResource(R.string.univ),
+                fontSize = 22.sp,
+                color = Color.DarkGray
+            )
+        }
+
         Spacer(modifier = Modifier.height(20.dp))
+
+        // ====== CARD 1 (Abu-Abu) ======
         Card(
             modifier = Modifier
                 .fillMaxWidth()
                 .padding(12.dp),
-                colors = CardDefaults.cardColors(
-                containerColor = Color.DarkGray
-            )
+            colors = CardDefaults.cardColors(containerColor = Color.DarkGray)
         ) {
             Row(
                 verticalAlignment = Alignment.CenterVertically,
                 modifier = Modifier.padding(10.dp)
             ) {
-                val gambar = painterResource(id = R.drawable.Logo_Umy)
+                val gambar = painterResource(id = R.drawable.logoumy)
                 Image(
-                        painter = gambar,
-                        contentDescription = null,
-                        modifier = Modifier
+                    painter = gambar,
+                    contentDescription = null,
+                    modifier = Modifier
                         .size(100.dp)
                         .padding(5.dp)
                 )
@@ -71,17 +82,5 @@ fun AktivitasPertama(modifier: Modifier = Modifier) {
                 }
             }
         }
-        Box(
-                modifier = Modifier
-                .fillMaxWidth()
-                .padding(top = 50.dp)
-        ) {
-            Text(
-                    text = stringResource(id = R.string.copy),
-                    modifier = Modifier
-                    .align(Alignment.BottomCenter)
-                    .padding(10.dp)
-            )
-        }
-    }
-}
+
+
