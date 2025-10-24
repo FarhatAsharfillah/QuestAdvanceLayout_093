@@ -43,7 +43,7 @@ fun AktivitasPertama(modifier: Modifier = Modifier) {
 
         Spacer(modifier = Modifier.height(20.dp))
 
-        // ====== CARD 1 (Abu-Abu) ======
+
         Card(
             modifier = Modifier
                 .fillMaxWidth()
@@ -80,5 +80,22 @@ fun AktivitasPertama(modifier: Modifier = Modifier) {
                 }
             }
         }
-
+        Card(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(12.dp),
+            colors = CardDefaults.cardColors(containerColor = Color.Blue)
+        ) {
+            Row(
+                verticalAlignment = Alignment.CenterVertically,
+                modifier = Modifier.padding(10.dp)
+            ) {
+                val gambar = painterResource(id = R.drawable.logoumy)
+                Image(
+                    painter = gambar,
+                    contentDescription = null,
+                    modifier = Modifier
+                        .size(100.dp)
+                        .padding(5.dp)
+                )
 
